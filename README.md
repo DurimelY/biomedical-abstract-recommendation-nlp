@@ -53,6 +53,10 @@ The dense retrieval approach achieved a 54.8% relative improvement in validation
 
 Results are transcribed from the saved notebook outputs, not from a new end-to-end execution. Official test labels, test scores, ranking and submission CSVs were not supplied. See [aggregate results](results/validation_metrics.csv).
 
+## Presentation
+
+The Group 5 oral presentation (Master 2 IDS, 2026) confirms the results and methodology of Project 3. See the [presentation summary](presentations/README.md), covering slides 1–15. The last three slides of the original deck describe the group's secondary Project 1, outside my personal contribution and the scope of this repository. The presentation reports that Script 2 produced a 2,000-row test submission for 200 queries, with six format checks passed; the actual submission CSV and official test scores were not supplied.
+
 ## Repository structure
 
 ```text
@@ -70,6 +74,7 @@ Results are transcribed from the saved notebook outputs, not from a new end-to-e
 ├── results/
 │   ├── README.md
 │   └── validation_metrics.csv
+├── presentations/README.md
 └── references/README.md
 ```
 
