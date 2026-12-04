@@ -1,0 +1,5 @@
+method,tuning_ndcg_at_10,tuning_mrr_at_10,validation_ndcg_at_10,validation_mrr_at_10
+TF-IDF + cosine,0.4656,0.6481,0.4244,0.6433
+BM25,0.4999,0.7006,0.4637,0.7013
+BM25 + Rocchio,0.4988,0.6728,0.4692,0.6874
+Sentence Transformer,0.7259,0.9172,0.7262,0.9283

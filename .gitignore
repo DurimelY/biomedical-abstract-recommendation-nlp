@@ -1,0 +1,14 @@
+# Local course data and generated outputs
+*.csv.gz
+medrxiv2026_*.csv
+*predictions.csv
+Groupe*_Projet3_*.csv
+data/*
+!data/README.md
+# Local environments and model caches
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+.DS_Store
